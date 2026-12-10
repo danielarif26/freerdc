@@ -16,7 +16,7 @@
     "@freerdc/protocol": "0.1.0",
     "@modelcontextprotocol/node": "2.0.0",
     "@modelcontextprotocol/server": "2.0.0",
-    "ws": "8.21.3",
+    "ws": "8.23.2",
     "zod": "^4.6.1"
   },
   "devDependencies": {
